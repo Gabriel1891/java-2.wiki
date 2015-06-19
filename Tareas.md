@@ -1,4 +1,5 @@
 Tareas:
 
 Estudiar de los libros el tema excepciones.
-10/152015 como se construyen excepciones heredando la clase exception.
+10/15/2015 como se construyen excepciones heredando la clase exception.
+18-6-2015 Hacer una validación donde escribas una palabra y tenga un rango mínimo de 4 a 10 caracteres
