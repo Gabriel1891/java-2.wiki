@@ -9,4 +9,10 @@ Estudiar de los libros el tema excepciones.
 6-7-2015 Diferencias entre arraylist y linkedlist
 ----------------------------------------------------------------------------------------------------------------
 13-7-2015 Investigar librería JTable
----------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------
+Usuario                             Nomina
+nombre    String                    Usuario           usuario 
+email     String                    sueldoBase        float
+edad      int                       horasLaboradas    int
+
+Crear una clase modelo llamada ModeloPersistenciaNomina que guarde varias nominas de forma serializada
